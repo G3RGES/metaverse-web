@@ -1,5 +1,6 @@
 /* eslint-disable no-unused-vars */
 import React from "react";
+import PropTypes from "prop-types";
 
 // assets
 import HeroPng from "../assets/hero.png";
@@ -77,5 +78,7 @@ const Hero = ({ togglePlay }) => {
     </>
   );
 };
+
+Hero.propTypes = { togglePlay: PropTypes.func.isRequired };
 
 export default Hero;

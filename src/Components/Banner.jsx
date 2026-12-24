@@ -1,5 +1,6 @@
 /* eslint-disable no-unused-vars */
 import React from "react";
+import PropTypes from "prop-types";
 
 // assets
 import BannerPng from "../assets/banner1.png";
@@ -74,5 +75,7 @@ const Banner = ({ togglePlay }) => {
     </div>
   );
 };
+
+Banner.propTypes = { togglePlay: PropTypes.func.isRequired };
 
 export default Banner;

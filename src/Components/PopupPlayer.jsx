@@ -1,5 +1,6 @@
 /* eslint-disable no-unused-vars */
 import React from "react";
+import PropTypes from "prop-types";
 
 // icons
 import { IoClose } from "react-icons/io5";
@@ -35,10 +36,10 @@ const PopupPlayer = ({ isPlaying, togglePlay }) => {
                   height="315"
                   src="https://www.youtube.com/embed/qo86o0FllcY?si=IkhA0VsY2qnXMrHQ"
                   title="YouTube video player"
-                  frameborder="0"
+                  frameBorder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
                 ></iframe>
               </div>
             </div>
@@ -48,5 +49,7 @@ const PopupPlayer = ({ isPlaying, togglePlay }) => {
     </>
   );
 };
+
+PopupPlayer.propTypes = { isPlaying: PropTypes.bool.isRequired, togglePlay: PropTypes.func.isRequired };
 
 export default PopupPlayer;
