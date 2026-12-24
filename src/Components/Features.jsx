@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 
 // icons
 import { FaCameraRetro } from "react-icons/fa";
@@ -54,7 +52,7 @@ const Features = () => {
               ({ icon, name, link, description, aosDelay }, idx) => (
                 <div
                   className="text-center group space-y-3 sm:space-y-6 p-4 sm:py-10 bg-dark
-                  hover:bg-gradient-to-r from-primary to-secondary
+                  hover:bg-linear-to-r from-primary to-secondary
                   hover:shadow-[0_0_40px_#007cfff0] text-white hover:text-black
                   rounded-lg duration-300"
                   data-aos="fade-up"

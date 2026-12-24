@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 import PropTypes from "prop-types";
 
 // assets
@@ -23,7 +21,7 @@ const Banner2 = ({ togglePlay }) => {
               >
                 GET READY TO ENJ0Y VR{" "}
                 <span
-                  className="bg-clip-text text-transparent bg-gradient-to-l from-primary
+                  className="bg-clip-text text-transparent bg-linear-to-l from-primary
                 to-secondary"
                 >
                   MOVIES WITH OUR PLATFORM
@@ -58,7 +56,7 @@ const Banner2 = ({ togglePlay }) => {
 
             {/* backgrond color blob */}
             <div
-              className="h-[300px] w-[300px] bg-gradient-to-r from-primary to-secondary 
+              className="h-[300px] w-[300px] bg-linear-to-r from-primary to-secondary 
             rounded-full absolute 
             bottom-[-50px] left-[300px] blur-3xl opacity-50"
             ></div>

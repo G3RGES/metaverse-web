@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 import PropTypes from "prop-types";
 
 // assets
@@ -25,7 +23,7 @@ const Hero = ({ togglePlay }) => {
               <h1 data-aos="fade-right" className="text-4xl font-semibold ">
                 GET READY TO ENJ0Y VR{" "}
                 <span
-                  className="bg-clip-text text-transparent bg-gradient-to-l from-primary
+                  className="bg-clip-text text-transparent bg-linear-to-l from-primary
                 to-secondary"
                 >
                   GAMES WITH OUR PLATFORM
@@ -70,7 +68,7 @@ const Hero = ({ togglePlay }) => {
 
           {/* animatied blob */}
           <div
-            className="h-[300px] w-[300px] bg-gradient-to-r from-primary to-secondary
+            className="h-[300px] w-[300px] bg-linear-to-r from-primary to-secondary
           rounded-full absolute top-0 left-0 blur-3xl animated-wrapper "
           ></div>
         </div>

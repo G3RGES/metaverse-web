@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 
 // assets
 import AppStoreImg from "../assets/website/app_store.png";
